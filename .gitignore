@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.zip
+*.log
+*.manifest
+*.item
+*.jsonl
+LauncherInstalled.dat
+queue.json
+Fortnite-recovery-*/
